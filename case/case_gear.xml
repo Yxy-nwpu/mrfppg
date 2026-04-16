@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<body>
+    <m2p_generate>
+        <print_info>
+            <h>true</h>
+            <id>false</id>
+            <phase_id>true</phase_id>
+            <reftag>true</reftag>
+        </print_info>
+        <in_path value=""/>
+        <out_path value=""/>
+        <cell_size value="0.6"/> 
+        <thread_num value="64"/> 
+
+        <feature_line value="true"/>
+        <feature_threshold value="0.833"/>
+        <feature_id value="-20"/> 
+
+        <opt_surface value="true"/>
+        <opt_surface_step value="200"/> 
+        <opt_surface_rm_coeff value="0.5"/>
+
+        <opt_inside value="true"/>
+        <opt_inside_step value="20"/>
+
+        <opt_inside_rm_coeff value="1"/> 
+        <opt_layer_num value="3"/> 
+        <cell_ratio value="1"/>
+        <p_inside value="0"/>
+        <p_surface value="1"/>
+        <phase_id_surface value="1"/>
+        <phase_id_inside value="-1"/>
+        <geometry_list>
+            <filename value="gear1.stl"/>
+        </geometry_list>
+        <booleans>
+        </booleans>
+    </m2p_generate>
+    <multi_resolution>
+        <Lmax value = "3"/> <!-- # 最大层数 -->
+        <level_ratio value = "2.0"/> <!-- # 层数之间的比例（粒子大小比例） -->
+        <domain_min_glbl x = "70.0" y = "44.0" z = "26.0"/> <!-- # 全局包围盒 -->
+        <domain_max_glbl x = "140.0" y = "200.0" z = "193.0"/>
+    </multi_resolution>
+    <simple_refinement_regions>
+        <simple_refinement_region>
+            <type value = "SRR_AABB_IN"/>
+            <level value = "0"/> 
+            <padding value = "2"/> 
+            <box_min x = "75.0" y = "71.0" z = "31.0"/> 
+            <box_max x = "135.0" y = "173.0" z = "188.0"/>
+        </simple_refinement_region>
+        <simple_refinement_region>
+            <type value = "SRR_AABB_IN"/>
+            <level value = "1"/>
+            <padding value = "2"/> 
+            <box_min x = "80.0" y = "86.0" z = "36.0"/> 
+            <box_max x = "130.0" y = "158.0" z = "183.0"/>
+        </simple_refinement_region>
+         <simple_refinement_region>
+            <type value = "SRR_AABB_IN"/>
+            <level value = "2"/>  
+            <padding value = "2"/>  
+            <box_min x = "85.0" y = "101.0" z = "41.0"/> 
+            <box_max x = "125.0" y = "143.0" z = "178.0"/>
+        </simple_refinement_region>
+        <!-- <simple_refinement_region>
+            <type value = "SRR_AABB_IN"/>
+            <level value = "3"/>  
+            <padding value = "2"/>   
+            <box_min x = "0.25" y = "-0.05" z = "-0.05"/> 
+            <box_max x = "0.35" y = "0.05" z = "0.05"/>
+        </simple_refinement_region> 
+        <simple_refinement_region>
+            <type value = "SRR_AABB_IN"/>
+            <level value = "4"/>  
+            <padding value = "2"/> 
+            <box_min x = "0.26" y = "-0.04" z = "-0.04"/>  
+            <box_max x = "0.34" y = "0.04" z = "0.04"/>
+        </simple_refinement_region>
+        <simple_refinement_region>
+            <type value = "SRR_AABB_IN"/>
+            <level value = "5"/>  
+            <padding value = "2"/>  
+            <box_min x = "0.27" y = "-0.03" z = "-0.03"/> 
+            <box_max x = "0.33" y = "0.03" z = "0.03"/>
+        </simple_refinement_region> -->
+    </simple_refinement_regions>
+</body>

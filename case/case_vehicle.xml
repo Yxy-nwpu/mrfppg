@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<body>
+    <m2p_generate>
+        <print_info>
+            <h>true</h>
+            <id>false</id>
+            <phase_id>true</phase_id>
+            <reftag>true</reftag>
+        </print_info>
+        <in_path value=""/>
+        <out_path value=""/>
+        <cell_size value="0.02"/> 
+        <thread_num value="64"/> 
+
+        <feature_line value="true"/>
+        <feature_threshold value="0.833"/>
+        <feature_id value="-20,-20,-20"/> 
+
+        <opt_surface value="false"/>
+        <opt_surface_step value="50"/> 
+        <opt_surface_rm_coeff value="0.5"/>
+
+        <opt_inside value="true"/>
+        <opt_inside_step value="10"/>
+
+        <opt_inside_rm_coeff value="1"/> 
+        <opt_layer_num value="3"/> 
+<!-- 
+        <cell_ratio value="1"/>
+        <p_inside value="0"/>
+        <p_surface value="1"/>
+        <phase_id_surface value="1"/>
+        <phase_id_inside value="-1"/>
+        <geometry_list>
+            <filename value="s90-body.stl"/>
+        </geometry_list> -->
+
+
+        <cell_ratio value="1,1,1"/>
+        <p_inside value="0,0,0"/>
+        <p_surface value="1,1,1"/>
+        <phase_id_surface value="1,2,2"/>
+        <phase_id_inside value="-1,-1,-1"/>
+        <geometry_list>
+            <filename value="s90-body.stl"/>
+            <filename value="s90-wheel1.stl"/>
+            <filename value="s90-wheel2.stl"/>
+        </geometry_list>
+        <booleans>
+        </booleans>
+    </m2p_generate>
+    <multi_resolution>
+        <Lmax value = "2"/> 
+        <level_ratio value = "2.0"/> 
+        <domain_min_glbl x="-1.5" y="-3.0" z="-0.5"/>
+        <domain_max_glbl x="1.5" y="3.0" z="2.0"/>
+    </multi_resolution>
+    <simple_refinement_regions>
+        <simple_refinement_region>
+            <type value = "SRR_AABB_IN"/>
+            <level value = "1"/> 
+            <padding value = "5"/> 
+            <box_min x = "-1.0" y = "-2.6" z = "0.0"/>
+            <box_max x = "1.0" y = "-1.1" z = "1.2"/>
+        </simple_refinement_region>
+        <simple_refinement_region>
+            <type value = "SRR_AABB_IN"/>
+            <level value = "1"/>
+            <padding value = "5"/> 
+            <box_min x = "-1.0" y = "1.85" z = "0.0"/>
+            <box_max x = "1.0" y = "2.55" z = "1.2"/>
+        </simple_refinement_region>
+        <!-- <simple_refinement_region>
+            <type value = "SRR_AABB_IN"/>
+            <level value = "1"/>
+            <padding value = "5"/> 
+            <box_min x = "0.0" y = "1.25" z = "0.0"/>
+            <box_max x = "1.0" y = "2.75" z = "1.45"/>
+        </simple_refinement_region> -->
+    </simple_refinement_regions>
+</body>
